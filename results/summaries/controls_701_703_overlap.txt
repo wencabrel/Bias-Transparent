@@ -1,0 +1,6 @@
+runs: 282 (reps 701-703)
+first start: 2026-12-26 20:32:47+08:00
+last end:    2026-12-28 08:30:14+08:00
+consecutive pairs where the next run starts before the previous ends: 0
+min gap 0 s, max gap 1 s (times are recorded to the second; 0 s = back to back)
+runs with non-zero exit code: [('P3BASE1', 'Tunnel', 'rep701')]
