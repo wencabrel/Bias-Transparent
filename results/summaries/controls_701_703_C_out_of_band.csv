@@ -1,0 +1,84 @@
+variant,sequence,ate_m,band_lo,band_hi,direction,gap_m,gap_pct_of_band_edge
+P3BASE1_rep701,Downstair,0.113089,0.094,0.138,in band,0.0,0.0
+P3BASE1_rep701,CorriLoop,0.096321,0.079,0.119,in band,0.0,0.0
+P3BASE1_rep701,BiCorridor,0.266547,0.55,0.629,better (below band),-0.2835,-51.5
+P3BASE1_rep701,SlopeStair,0.605936,0.516,0.623,in band,0.0,0.0
+P3BASE1_rep701,Overpass,0.203476,0.197,0.331,in band,0.0,0.0
+P3BASE1_rep701,Quad,0.910324,0.833,0.901,worse (above band),0.0093,1.0
+P3BIAS1_rep701,Downstair,0.113606,0.094,0.134,in band,0.0,0.0
+P3BIAS1_rep701,CorriLoop,0.100563,0.081,0.121,in band,0.0,0.0
+P3BIAS1_rep701,BiCorridor,0.690194,0.232,0.272,worse (above band),0.4182,153.7
+P3BIAS1_rep701,SlopeStair,0.606439,0.622,0.662,better (below band),-0.0156,-2.5
+P3BIAS1_rep701,Tunnel,0.205114,0.169,0.209,in band,0.0,0.0
+P3BIAS1_rep701,Overpass,0.220328,0.231,0.271,better (below band),-0.0107,-4.6
+P3BIAS1_rep701,Quad,0.914821,0.838,0.878,worse (above band),0.0368,4.2
+P3BASE3_rep701,Downstair,0.11329,0.092,0.132,in band,0.0,0.0
+P3BASE3_rep701,CorriLoop,0.09681,0.072,0.112,in band,0.0,0.0
+P3BASE3_rep701,BiCorridor,0.6339,0.589,0.629,worse (above band),0.0049,0.8
+P3BASE3_rep701,SlopeStair,0.626303,0.55,0.59,worse (above band),0.0363,6.2
+P3BASE3_rep701,Tunnel,0.187934,0.171,0.211,in band,0.0,0.0
+P3BASE3_rep701,Overpass,0.225225,0.222,0.262,in band,0.0,0.0
+P3BASE3_rep701,Quad,0.911096,0.85,0.89,worse (above band),0.0211,2.4
+P3BIAS3_rep701,Downstair,0.119489,0.106,0.146,in band,0.0,0.0
+P3BIAS3_rep701,CorriLoop,0.103599,0.082,0.122,in band,0.0,0.0
+P3BIAS3_rep701,BiCorridor,0.249016,0.289,0.329,better (below band),-0.04,-13.8
+P3BIAS3_rep701,SlopeStair,0.608095,0.565,0.605,worse (above band),0.0031,0.5
+P3BIAS3_rep701,Tunnel,0.200744,0.165,0.205,in band,0.0,0.0
+P3BIAS3_rep701,Overpass,0.206232,0.194,0.234,in band,0.0,0.0
+P3BIAS3_rep701,Quad,0.940275,0.876,0.916,worse (above band),0.0243,2.7
+P3BASE10_rep701,Downstair,0.117645,0.093,0.161,in band,0.0,0.0
+P3BASE10_rep701,CorriLoop,0.093382,0.074,0.114,in band,0.0,0.0
+P3BASE10_rep701,BiCorridor,0.273239,0.606,0.646,better (below band),-0.3328,-54.9
+P3BASE10_rep701,SlopeStair,0.589892,0.531,0.571,worse (above band),0.0189,3.3
+P3BASE10_rep701,Tunnel,0.175187,0.154,0.194,in band,0.0,0.0
+P3BASE10_rep701,Overpass,0.2088,0.207,0.247,in band,0.0,0.0
+P3BASE10_rep701,Quad,0.905276,0.88,0.92,in band,0.0,0.0
+P3BIAS10_rep701,Downstair,0.135716,0.131,0.186,in band,0.0,0.0
+P3BIAS10_rep701,CorriLoop,0.105733,0.085,0.125,in band,0.0,0.0
+P3BIAS10_rep701,BiCorridor,0.589644,0.543,0.583,worse (above band),0.0066,1.1
+P3BIAS10_rep701,SlopeStair,0.612217,0.54,0.58,worse (above band),0.0322,5.6
+P3BIAS10_rep701,Tunnel,0.219457,0.286,0.326,better (below band),-0.0665,-23.3
+P3BIAS10_rep701,Overpass,0.179319,0.215,0.255,better (below band),-0.0357,-16.6
+P3BIAS10_rep701,Quad,0.874219,0.797,0.837,worse (above band),0.0372,4.4
+P3BASE30_rep701,Downstair,0.129102,0.113,0.153,in band,0.0,0.0
+P3BASE30_rep701,CorriLoop,0.097506,0.077,0.117,in band,0.0,0.0
+P3BASE30_rep701,BiCorridor,0.591999,0.584,0.624,in band,0.0,0.0
+P3BASE30_rep701,SlopeStair,0.555124,0.555,0.595,in band,0.0,0.0
+P3BASE30_rep701,Tunnel,0.184556,0.184,0.224,in band,0.0,0.0
+P3BASE30_rep701,Overpass,0.161997,0.143,0.183,in band,0.0,0.0
+P3BASE30_rep701,Quad,0.838864,0.861,0.901,better (below band),-0.0221,-2.6
+P3BIAS30_rep701,Downstair,0.174008,0.188,0.228,better (below band),-0.014,-7.4
+P3BIAS30_rep701,CorriLoop,0.12301,0.102,0.142,in band,0.0,0.0
+P3BIAS30_rep701,BiCorridor,0.607711,0.582,0.622,in band,0.0,0.0
+P3BIAS30_rep701,SlopeStair,0.562119,0.547,0.587,in band,0.0,0.0
+P3BIAS30_rep701,Tunnel,0.278837,0.308,0.348,better (below band),-0.0292,-9.5
+P3BIAS30_rep701,Overpass,0.165741,0.153,0.193,in band,0.0,0.0
+P3BIAS30_rep701,Quad,0.846771,0.783,0.823,worse (above band),0.0238,2.9
+P3BASE100_rep701,Downstair,0.194514,0.272,0.431,better (below band),-0.0775,-28.5
+P3BASE100_rep701,CorriLoop,0.110673,0.076,0.139,in band,0.0,0.0
+P3BASE100_rep701,BiCorridor,1.113528,0.851,1.881,in band,0.0,0.0
+P3BASE100_rep701,SlopeStair,0.581468,0.498,0.561,worse (above band),0.0205,3.6
+P3BASE100_rep701,Tunnel,0.31912,0.336,0.534,better (below band),-0.0169,-5.0
+P3BASE100_rep701,Overpass,0.232811,-0.034,1.107,in band,0.0,0.0
+P3BASE100_rep701,Quad,0.814823,0.768,0.881,in band,0.0,0.0
+P3BIAS100_rep701,Downstair,0.293608,0.33,0.37,better (below band),-0.0364,-11.0
+P3BIAS100_rep701,CorriLoop,0.164143,0.175,0.215,better (below band),-0.0109,-6.2
+P3BIAS100_rep701,BiCorridor,1.263329,1.515,1.555,better (below band),-0.2517,-16.6
+P3BIAS100_rep701,SlopeStair,0.616639,0.557,0.597,worse (above band),0.0196,3.3
+P3BIAS100_rep701,Tunnel,0.640895,0.824,0.864,better (below band),-0.1831,-22.2
+P3BIAS100_rep701,Overpass,0.239289,0.592,0.632,better (below band),-0.3527,-59.6
+P3BIAS100_rep701,Quad,0.772145,0.714,0.754,worse (above band),0.0181,2.4
+P3BASE1_rep702,Downstair,0.113865,0.094,0.138,in band,0.0,0.0
+P3BASE1_rep702,CorriLoop,0.095347,0.079,0.119,in band,0.0,0.0
+P3BASE1_rep702,BiCorridor,0.229162,0.55,0.629,better (below band),-0.3208,-58.3
+P3BASE1_rep702,SlopeStair,0.579971,0.516,0.623,in band,0.0,0.0
+P3BASE1_rep702,Tunnel,0.201274,0.148,0.191,worse (above band),0.0103,5.4
+P3BASE1_rep702,Overpass,0.241744,0.197,0.331,in band,0.0,0.0
+P3BASE1_rep702,Quad,0.904167,0.833,0.901,worse (above band),0.0032,0.4
+P3BASE100_rep702,Downstair,0.191501,0.272,0.431,better (below band),-0.0805,-29.6
+P3BASE100_rep702,CorriLoop,0.116093,0.076,0.139,in band,0.0,0.0
+P3BASE100_rep702,BiCorridor,1.144544,0.851,1.881,in band,0.0,0.0
+P3BASE100_rep702,SlopeStair,0.581131,0.498,0.561,worse (above band),0.0201,3.6
+P3BASE100_rep702,Tunnel,0.316747,0.336,0.534,better (below band),-0.0193,-5.7
+P3BASE100_rep702,Overpass,0.231352,-0.034,1.107,in band,0.0,0.0
+P3BASE100_rep702,Quad,0.809728,0.768,0.881,in band,0.0,0.0
