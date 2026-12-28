@@ -67,7 +67,7 @@ with open(S / 'controls_701_703_runs.csv', 'w', newline='') as f:
 bands = {}; cur = None
 for l in open(S / 'expected_controls_701_703.md'):
     if l.startswith('### '): cur = l[4:].strip()
-    m = re.match(r'\| (\w+) \| (\d+) \| ([\d.]+)-([\d.]+) \| ([\d.]+)-([\d.]+) \|', l)
+    m = re.match(r'\| (\w+) \| (\d+) \| ([\d.]+)-([\d.]+) \| (-?[\d.]+)-([\d.]+) \|', l)
     if m and cur: bands[(cur, m[1])] = (float(m[5]), float(m[6]))
 
 md = ['# Controls rerun, reps 701-703: results', '',
