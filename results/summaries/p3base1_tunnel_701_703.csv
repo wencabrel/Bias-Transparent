@@ -1,0 +1,5 @@
+rep,result,ate_m,start,end,in_band
+701,failed (exit 1; no trajectory),,2026-12-27T15:57:52+08:00,2026-12-27T16:04:34+08:00,
+702,completed,0.201274,2026-12-28T00:11:01+08:00,2026-12-28T00:17:43+08:00,OUT
+703,completed,0.176339,2026-12-28T17:57:32+08:00,2026-12-28T18:04:15+08:00,IN
+# pre-registered band P3BASE1/Tunnel: 0.148-0.191
